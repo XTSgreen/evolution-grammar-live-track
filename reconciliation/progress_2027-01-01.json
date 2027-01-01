@@ -1,0 +1,187 @@
+{
+  "run_at_utc": "2027-01-01 10:30:30",
+  "kind": "interim_progress",
+  "window": {
+    "start": "2026-09-01",
+    "end": "2027-02-28"
+  },
+  "metadata_file": "metadata.tsv.zst",
+  "rows_in_window": 5298,
+  "distinct_rbd_mutations_seen": 97,
+  "note": "月度进度快照；正式对账 2027-03-01 按注册协议重算，本文件不构成对账结果",
+  "systems": {
+    "v1": [
+      {
+        "file": "v1/predictions_v3_linear.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 0,
+        "hit@10_so_far": 0.0,
+        "hit_details_top10": [],
+        "nominations_top50": 50,
+        "hits_top50": 2,
+        "hit@50_so_far": 0.04,
+        "hit_details_top50": [
+          {
+            "mutation": "484R",
+            "first_date": "2026-10-11"
+          },
+          {
+            "mutation": "483R",
+            "first_date": "2026-10-21"
+          }
+        ]
+      },
+      {
+        "file": "v1/predictions_v3_lm.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 1,
+        "hit@10_so_far": 0.1,
+        "hit_details_top10": [
+          {
+            "mutation": "441F",
+            "first_date": "2026-10-06"
+          }
+        ],
+        "nominations_top50": 50,
+        "hits_top50": 2,
+        "hit@50_so_far": 0.04,
+        "hit_details_top50": [
+          {
+            "mutation": "441F",
+            "first_date": "2026-10-06"
+          },
+          {
+            "mutation": "452S",
+            "first_date": "2026-10-20"
+          }
+        ]
+      }
+    ],
+    "v2": [
+      {
+        "file": "v2/predictions_bloom_esc.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 0,
+        "hit@10_so_far": 0.0,
+        "hit_details_top10": [],
+        "nominations_top50": 50,
+        "hits_top50": 3,
+        "hit@50_so_far": 0.06,
+        "hit_details_top50": [
+          {
+            "mutation": "484R",
+            "first_date": "2026-10-11"
+          },
+          {
+            "mutation": "476S",
+            "first_date": "2026-10-29"
+          },
+          {
+            "mutation": "444N",
+            "first_date": "2026-10-19"
+          }
+        ]
+      },
+      {
+        "file": "v2/predictions_bloom_full.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 0,
+        "hit@10_so_far": 0.0,
+        "hit_details_top10": [],
+        "nominations_top50": 50,
+        "hits_top50": 3,
+        "hit@50_so_far": 0.06,
+        "hit_details_top50": [
+          {
+            "mutation": "476S",
+            "first_date": "2026-10-29"
+          },
+          {
+            "mutation": "484R",
+            "first_date": "2026-10-11"
+          },
+          {
+            "mutation": "444N",
+            "first_date": "2026-10-19"
+          }
+        ]
+      },
+      {
+        "file": "v2/predictions_bloom_zeroshot.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 0,
+        "hit@10_so_far": 0.0,
+        "hit_details_top10": [],
+        "nominations_top50": 50,
+        "hits_top50": 3,
+        "hit@50_so_far": 0.06,
+        "hit_details_top50": [
+          {
+            "mutation": "476S",
+            "first_date": "2026-10-29"
+          },
+          {
+            "mutation": "444N",
+            "first_date": "2026-10-19"
+          },
+          {
+            "mutation": "484R",
+            "first_date": "2026-10-11"
+          }
+        ]
+      },
+      {
+        "file": "v2/predictions_v3_linear.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 0,
+        "hit@10_so_far": 0.0,
+        "hit_details_top10": [],
+        "nominations_top50": 50,
+        "hits_top50": 2,
+        "hit@50_so_far": 0.04,
+        "hit_details_top50": [
+          {
+            "mutation": "484R",
+            "first_date": "2026-10-11"
+          },
+          {
+            "mutation": "483R",
+            "first_date": "2026-10-21"
+          }
+        ]
+      },
+      {
+        "file": "v2/predictions_v3_lm.csv",
+        "missing": false,
+        "nominations_top10": 10,
+        "hits_top10": 1,
+        "hit@10_so_far": 0.1,
+        "hit_details_top10": [
+          {
+            "mutation": "441F",
+            "first_date": "2026-10-06"
+          }
+        ],
+        "nominations_top50": 50,
+        "hits_top50": 2,
+        "hit@50_so_far": 0.04,
+        "hit_details_top50": [
+          {
+            "mutation": "441F",
+            "first_date": "2026-10-06"
+          },
+          {
+            "mutation": "452S",
+            "first_date": "2026-10-20"
+          }
+        ]
+      }
+    ]
+  }
+}
